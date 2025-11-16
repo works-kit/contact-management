@@ -1,12 +1,11 @@
 package developer.mohammadnuridin.app.service.impl;
 
-import developer.mohammadnuridin.app.entity.User;
 import developer.mohammadnuridin.app.dto.*;
+import developer.mohammadnuridin.app.entity.User;
 import developer.mohammadnuridin.app.exception.ValidationService;
 import developer.mohammadnuridin.app.repository.UserRepository;
 import developer.mohammadnuridin.app.security.BCrypt;
 import org.springframework.beans.factory.annotation.Autowired;
-import org.springframework.data.domain.Example;
 import org.springframework.http.HttpStatus;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
